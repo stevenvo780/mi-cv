@@ -309,10 +309,10 @@ export const productos: Producto[] = [
       es: 'PWA offline para moderar debates académicos y competitivos: gestiona turnos, cronómetro, puntuación y detección de falacias, e incluye un simulador de dinámicas con autómata celular (canvas 2D) heredado de la investigación en sistemas complejos.',
       en: 'Offline PWA to moderate academic and competitive debates: manages turns, timer, scoring and fallacy detection, and bundles a dynamics simulator with a cellular automaton (2D canvas) inherited from the complex-systems research.',
     },
-    url: 'https://debates.cafeteriadelcaos.com',
+    url: 'https://agon.stevenvallejo.com',
     repo: 'https://github.com/stevenvo780/debatesuite',
     status: 'live',
-    badge: { es: 'En vivo · Cafetería del Caos', en: 'Live · Cafetería del Caos' },
+    badge: { es: 'En vivo', en: 'Live' },
   },
 
   /* ===================== CIENCIAS ===================== */

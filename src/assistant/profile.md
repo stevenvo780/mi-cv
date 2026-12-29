@@ -762,16 +762,12 @@ github.com/stevenvo780/SistemaDeTrasporteTrenes
 X.4
 #### Comunidad y diálogo intelectual
 
-##### Cafetería del Caos <https://www.cafeteriadelcaos.com/>
+##### Cafetería del Caos (proyecto pasado)
 
 Comunidad intelectual virtual en Discord para el intercambio de ideas en filosofía, ciencia, literatura y arte. La plaza de los jueves: la palabra que hace pensar, en la práctica.
-cafeteriadelcaos.com <https://www.cafeteriadelcaos.com/>
-
-##### Cafetería del Caos (Next) <https://cafeteria-del-caos-front-next.vercel.app>
+##### Cafetería del Caos (Next) (proyecto pasado)
 
 Versión optimizada de la red social de debates filosóficos.
-cafeteria-del-caos-front-next.vercel.app
-
 ##### Debates Util <https://github.com/stevenvo780/debatesUtil>
 
 Programa para gestionar y moderar debates de forma estructurada.
@@ -919,7 +915,7 @@ Filosofía analítica, lógica formal y simbólica, filosofía de la mente y de 
   - Ensayos (3): Ignosticismo — análisis filosófico crítico <https://medium.com/@stevenvallejo780/ignosticismo-an%C3%A1lisis-filos%C3%B3fico-cr%C3%ADtico-0cb2a411569f> · Crítica y dialéctica del Gnosticismo <https://medium.com/@stevenvallejo780/cr%C3%ADtica-y-dial%C3%A9ctica-del-gnosticismo-6173e5768a0c> · Filosofía y Programación <https://medium.com/@stevenvallejo780/filosof%C3%ADa-y-programaci%C3%B3n-una-exploraci%C3%B3n-profunda-de-paradigmas-y-arquitecturas-199df6786331>
 - Koinonía UdeA (Gobernanza estudiantil independiente) [Software libre]: Plataforma libre de gobernanza colectiva para el estudiantado del Instituto de Filosofía de la UdeA. Organiza problemas, deliberaciones, decisiones verificables e iniciativas con seguimiento. Es un proyecto independiente: no representa oficialmente a la Universidad. (sitio: https://koinonia-udea.stevenvallejo.com/ · código: https://github.com/stevenvo780/koinonia · en línea)
 - Gobierno Universitario UdeA (Gobernanza universitaria · informe IEP) [Visualización de investigación]: Visualización del informe de 2015 del Instituto de Estudios Políticos de la Universidad de Antioquia sobre gobierno universitario. Presenta actores, estructura del Consejo Superior Universitario y tensiones políticas entre 2010 y 2013. La investigación corresponde al equipo del IEP. (sitio: https://formacion-ciudadana-udea.vercel.app/ · código: https://github.com/stevenvo780/FormacionCiudadanaUdea · en línea)
-- Agón (Moderador de debates) [En vivo · Cafetería del Caos]: PWA offline para moderar debates académicos y competitivos: gestiona turnos, cronómetro, puntuación y detección de falacias, e incluye un simulador de dinámicas con autómata celular (canvas 2D) heredado de la investigación en sistemas complejos. (sitio: https://debates.cafeteriadelcaos.com · código: https://github.com/stevenvo780/debatesuite · en línea)
+- Agón (Moderador de debates) [En vivo]: PWA offline para moderar debates académicos y competitivos: gestiona turnos, cronómetro, puntuación y detección de falacias, e incluye un simulador de dinámicas con autómata celular (canvas 2D) heredado de la investigación en sistemas complejos. (sitio: https://agon.stevenvallejo.com · código: https://github.com/stevenvo780/debatesuite · en línea)
 - Enlaces del frente: CV Filósofo https://filosofo.stevenvallejo.com · Blog · Scholḗ https://schole.stevenvallejo.com
 
 ### Frente Ciencias — Sistemas complejos, emergencia, simulación.
